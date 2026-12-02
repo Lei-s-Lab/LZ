@@ -26,7 +26,7 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - PhD Students
+  - PhD Student
 ---
 
 > "日拱一卒，功不唐捐"
