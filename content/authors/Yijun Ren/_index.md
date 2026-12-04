@@ -19,7 +19,7 @@ interests:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:yijun.ren@cue.edu.cn'
+    link: 'mailto:yijun.ren@cau.edu.cn'
 
 email: ''
 
@@ -31,4 +31,4 @@ user_groups:
 
 > "Work and play"
 
-📧 Email: [yijun.ren@cue.edu.cn](mailto:yijun.ren@cue.edu.cn)
+📧 Email: [yijun.ren@cau.edu.cn](mailto:yijun.ren@cau.edu.cn)
